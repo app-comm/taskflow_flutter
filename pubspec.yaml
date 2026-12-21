@@ -1,0 +1,15 @@
+name: taskflow_flutter
+description: TaskFlow by Twesigye Valentine
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+
+flutter:
+  uses-material-design: true
